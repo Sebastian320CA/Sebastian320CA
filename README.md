@@ -50,7 +50,7 @@
 </table>
 
 <p align="center">
-  <sub>More: <a href="https://github.com/Sebastian320CA/NiriMote">NiriMote</a> · <a href="https://github.com/Sebastian320CA/hospital-service">SIGEBEX Hospital Service</a> · <a href="https://github.com/Sebastian320CA/san_rafael">Hospital Status Monitor</a> · <a href="https://github.com/Sebastian320CA/EcoGrow">EcoGrow</a></sub>
+  <sub>More: <a href="https://github.com/Sebastian320CA/NiriMote">NiriMote</a> · <a href="https://github.com/Sebastian320CA/hospital-service">Hospital Service</a> · <a href="https://github.com/Sebastian320CA/san_rafael">Hospital Status Monitor</a> · <a href="https://github.com/Sebastian320CA/EcoGrow">EcoGrow</a></sub>
 </p>
 
 <h2 align="center">Stack</h2>
